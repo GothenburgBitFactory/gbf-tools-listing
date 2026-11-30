@@ -118,7 +118,7 @@
       "00sapo"
     ],
     "rating": 2,
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "url": "https://github.com/00sapo/taskwarrior-appimage"
   },
   {
@@ -300,26 +300,6 @@
     "rating": 0,
     "updated": "2026-10-23",
     "url": "https://github.com/ALEENA-SUNNY/student_taskserver"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": null,
-    "dormant": false,
-    "language": [
-      "TypeScript"
-    ],
-    "license": null,
-    "name": "taskwarrior-task-management-skill",
-    "owner": [
-      "Adictya"
-    ],
-    "rating": 0,
-    "updated": "2026-04-13",
-    "url": "https://github.com/Adictya/taskwarrior-task-management-skill"
   },
   {
     "archived": false,
@@ -576,7 +556,7 @@
     "owner": [
       "CCExtractor"
     ],
-    "rating": 37,
+    "rating": 36,
     "updated": "2026-11-09",
     "url": "https://github.com/CCExtractor/ccsync"
   },
@@ -757,7 +737,7 @@
     "owner": [
       "DCsunset"
     ],
-    "rating": 260,
+    "rating": 261,
     "updated": "2026-11-04",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
@@ -997,7 +977,7 @@
     "owner": [
       "Eckii24"
     ],
-    "rating": 1,
+    "rating": 0,
     "updated": "2026-08-05",
     "url": "https://github.com/Eckii24/taskwarrior-web"
   },
@@ -1156,8 +1136,8 @@
     "owner": [
       "GZ0759"
     ],
-    "rating": 1,
-    "updated": "2026-11-28",
+    "rating": 0,
+    "updated": "2026-11-29",
     "url": "https://github.com/GZ0759/taskwarrior-motion"
   },
   {
@@ -2335,7 +2315,7 @@
     "owner": [
       "Sief-Ali"
     ],
-    "rating": 2,
+    "rating": 1,
     "updated": "2026-10-31",
     "url": "https://github.com/Sief-Ali/taskwarrior-web"
   },
@@ -3036,7 +3016,7 @@
     "owner": [
       "alcarney"
     ],
-    "rating": 2,
+    "rating": 1,
     "updated": "2026-01-16",
     "url": "https://github.com/alcarney/tasgau"
   },
@@ -4297,8 +4277,8 @@
     "owner": [
       "brokenpip3"
     ],
-    "rating": 71,
-    "updated": "2026-11-24",
+    "rating": 72,
+    "updated": "2026-11-30",
     "url": "https://github.com/brokenpip3/fatto"
   },
   {
@@ -4358,7 +4338,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -4577,7 +4557,7 @@
     "owner": [
       "catanadj"
     ],
-    "rating": 32,
+    "rating": 33,
     "updated": "2026-11-25",
     "url": "https://github.com/catanadj/taskwarrior-nautical"
   },
@@ -6545,6 +6525,26 @@
       "taskserver",
       "taskwarrior2"
     ],
+    "description": "Yet another Taskwarrior time-tracker",
+    "dormant": true,
+    "language": [
+      "Python"
+    ],
+    "license": "MIT License",
+    "name": "yatwtt",
+    "owner": [
+      "fmeynadier"
+    ],
+    "rating": 1,
+    "updated": "2016-02-11",
+    "url": "https://github.com/fmeynadier/yatwtt"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
     "description": null,
     "dormant": true,
     "language": [
@@ -6715,7 +6715,7 @@
     "owner": [
       "furan917"
     ],
-    "rating": 7,
+    "rating": 6,
     "updated": "2026-09-23",
     "url": "https://github.com/furan917/taskwarrior-web-portal"
   },
@@ -8294,7 +8294,7 @@
     "owner": [
       "jonestristand"
     ],
-    "rating": 6,
+    "rating": 5,
     "updated": "2026-11-12",
     "url": "https://github.com/jonestristand/task-warlock"
   },
@@ -8638,7 +8638,7 @@
       "kantord"
     ],
     "rating": 233,
-    "updated": "2026-11-28",
+    "updated": "2026-11-30",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -8698,7 +8698,7 @@
       "kdheepak"
     ],
     "rating": 2161,
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
   {
@@ -11696,7 +11696,7 @@
       "omniwaifu"
     ],
     "rating": 13,
-    "updated": "2026-11-26",
+    "updated": "2026-11-29",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -13252,7 +13252,7 @@
       "slzatz"
     ],
     "rating": 0,
-    "updated": "2026-11-19",
+    "updated": "2026-11-29",
     "url": "https://github.com/slzatz/taskwarrior_macos"
   },
   {
@@ -15053,7 +15053,7 @@
     "owner": [
       "yiwenlu66"
     ],
-    "rating": 1,
+    "rating": 0,
     "updated": "2026-11-06",
     "url": "https://github.com/yiwenlu66/taskwarrior-web"
   },
