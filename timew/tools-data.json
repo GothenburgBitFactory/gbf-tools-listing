@@ -580,7 +580,7 @@
     "owner": [
       "abuhamza"
     ],
-    "rating": 5,
+    "rating": 6,
     "updated": "2026-03-12",
     "url": "https://github.com/abuhamza/time-warriors"
   },
@@ -2109,6 +2109,25 @@
     "category": [
       "timewarrior"
     ],
+    "description": "Open-source voice task and time tracking. Use Cronicle in an AI chat, on Apple Watch, or with Taskwarrior and Timewarrior.",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "name": "cronicle",
+    "owner": [
+      "mconstant"
+    ],
+    "rating": 0,
+    "updated": "2026-11-30",
+    "url": "https://github.com/mconstant/cronicle"
+  },
+  {
+    "archived": false,
+    "category": [
+      "timewarrior"
+    ],
     "description": null,
     "dormant": false,
     "language": [
@@ -2994,7 +3013,7 @@
       "timewarrior-synchronize"
     ],
     "rating": 31,
-    "updated": "2026-11-28",
+    "updated": "2026-11-30",
     "url": "https://github.com/timewarrior-synchronize/timew-sync-client"
   },
   {
