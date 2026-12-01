@@ -304,6 +304,26 @@
   {
     "archived": false,
     "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": null,
+    "dormant": false,
+    "language": [
+      "TypeScript"
+    ],
+    "license": null,
+    "name": "taskwarrior-task-management-skill",
+    "owner": [
+      "Adictya"
+    ],
+    "rating": 0,
+    "updated": "2026-04-13",
+    "url": "https://github.com/Adictya/taskwarrior-task-management-skill"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskwarrior2",
       "taskwarrior3"
     ],
@@ -684,26 +704,6 @@
   {
     "archived": false,
     "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "These are my taskwarrior-related scripts, services, apps, etc.",
-    "dormant": true,
-    "language": [
-      "Shell"
-    ],
-    "license": null,
-    "name": "taskwarrior",
-    "owner": [
-      "Crisses"
-    ],
-    "rating": 1,
-    "updated": "2017-10-17",
-    "url": "https://github.com/Crisses/taskwarrior"
-  },
-  {
-    "archived": false,
-    "category": [
       "taskwarrior2",
       "taskwarrior3"
     ],
@@ -738,7 +738,7 @@
       "DCsunset"
     ],
     "rating": 261,
-    "updated": "2026-11-04",
+    "updated": "2026-12-01",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
   {
@@ -1196,7 +1196,7 @@
     "owner": [
       "GermanCalle"
     ],
-    "rating": 1,
+    "rating": 0,
     "updated": "2026-09-15",
     "url": "https://github.com/GermanCalle/taskwarrior-mcp-lite"
   },
@@ -1235,7 +1235,7 @@
     "owner": [
       "GothenburgBitFactory"
     ],
-    "rating": 160,
+    "rating": 159,
     "updated": "2024-07-28",
     "url": "https://github.com/GothenburgBitFactory/tasklib"
   },
@@ -4277,7 +4277,7 @@
     "owner": [
       "brokenpip3"
     ],
-    "rating": 72,
+    "rating": 73,
     "updated": "2026-11-30",
     "url": "https://github.com/brokenpip3/fatto"
   },
@@ -4338,7 +4338,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -4558,7 +4558,7 @@
       "catanadj"
     ],
     "rating": 33,
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "url": "https://github.com/catanadj/taskwarrior-nautical"
   },
   {
@@ -8557,7 +8557,7 @@
     "owner": [
       "jubnzv"
     ],
-    "rating": 37,
+    "rating": 36,
     "updated": "2023-07-16",
     "url": "https://github.com/jubnzv/go-taskwarrior"
   },
@@ -9218,7 +9218,7 @@
       "lbesnard"
     ],
     "rating": 23,
-    "updated": "2026-11-26",
+    "updated": "2026-11-30",
     "url": "https://github.com/lbesnard/task-tui"
   },
   {
@@ -9957,7 +9957,7 @@
     "owner": [
       "marriagav"
     ],
-    "rating": 82,
+    "rating": 81,
     "updated": "2026-11-17",
     "url": "https://github.com/marriagav/taskchamp"
   },
@@ -12514,7 +12514,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-11-27",
+    "updated": "2026-12-01",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13491,7 +13491,7 @@
     "owner": [
       "storypixel"
     ],
-    "rating": 6,
+    "rating": 5,
     "updated": "2026-04-07",
     "url": "https://github.com/storypixel/mcp-taskwarrior-ai"
   },
@@ -14372,7 +14372,7 @@
     "owner": [
       "tschaefer"
     ],
-    "rating": 6,
+    "rating": 5,
     "updated": "2026-08-17",
     "url": "https://github.com/tschaefer/taskwarrior-calendar"
   },
@@ -14392,7 +14392,7 @@
     "owner": [
       "tylyan"
     ],
-    "rating": 3,
+    "rating": 2,
     "updated": "2026-02-02",
     "url": "https://github.com/tylyan/taskwarrior-mcp"
   },
@@ -14533,7 +14533,7 @@
       "uroybd"
     ],
     "rating": 4,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "url": "https://github.com/uroybd/Meghnaad"
   },
   {
