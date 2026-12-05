@@ -118,7 +118,7 @@
       "00sapo"
     ],
     "rating": 2,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "url": "https://github.com/00sapo/taskwarrior-appimage"
   },
   {
@@ -300,26 +300,6 @@
     "rating": 0,
     "updated": "2026-10-23",
     "url": "https://github.com/ALEENA-SUNNY/student_taskserver"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": null,
-    "dormant": false,
-    "language": [
-      "TypeScript"
-    ],
-    "license": null,
-    "name": "taskwarrior-task-management-skill",
-    "owner": [
-      "Adictya"
-    ],
-    "rating": 0,
-    "updated": "2026-04-13",
-    "url": "https://github.com/Adictya/taskwarrior-task-management-skill"
   },
   {
     "archived": false,
@@ -1196,7 +1176,7 @@
     "owner": [
       "GermanCalle"
     ],
-    "rating": 1,
+    "rating": 0,
     "updated": "2026-09-15",
     "url": "https://github.com/GermanCalle/taskwarrior-app"
   },
@@ -1774,7 +1754,7 @@
     "owner": [
       "MattHandzel"
     ],
-    "rating": 37,
+    "rating": 36,
     "updated": "2026-08-16",
     "url": "https://github.com/MattHandzel/taskwarrior.nvim"
   },
@@ -2015,7 +1995,7 @@
       "PM7Task"
     ],
     "rating": 0,
-    "updated": "2026-12-03",
+    "updated": "2026-12-05",
     "url": "https://github.com/PM7Task/TaskServer"
   },
   {
@@ -2114,7 +2094,7 @@
     "owner": [
       "Praczet"
     ],
-    "rating": 5,
+    "rating": 4,
     "updated": "2026-10-21",
     "url": "https://github.com/Praczet/little-taskwarrior.nvim"
   },
@@ -4378,7 +4358,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-02",
+    "updated": "2026-12-04",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -4915,7 +4895,7 @@
     "owner": [
       "cinatic"
     ],
-    "rating": 151,
+    "rating": 152,
     "updated": "2026-10-23",
     "url": "https://github.com/cinatic/taskwhisperer"
   },
@@ -6565,26 +6545,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "Yet another Taskwarrior time-tracker",
-    "dormant": true,
-    "language": [
-      "Python"
-    ],
-    "license": "MIT License",
-    "name": "yatwtt",
-    "owner": [
-      "fmeynadier"
-    ],
-    "rating": 1,
-    "updated": "2016-02-11",
-    "url": "https://github.com/fmeynadier/yatwtt"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": null,
     "dormant": true,
     "language": [
@@ -6758,6 +6718,26 @@
     "rating": 6,
     "updated": "2026-09-23",
     "url": "https://github.com/furan917/taskwarrior-web-portal"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Docker image for taskwarrior web portal for use in Unraid",
+    "dormant": false,
+    "language": [
+      "Shell"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-web-portal-docker",
+    "owner": [
+      "furan917"
+    ],
+    "rating": 1,
+    "updated": "2026-11-25",
+    "url": "https://github.com/furan917/taskwarrior-web-portal-docker"
   },
   {
     "archived": false,
@@ -8537,7 +8517,7 @@
     "owner": [
       "jschlatow"
     ],
-    "rating": 440,
+    "rating": 439,
     "updated": "2026-05-21",
     "url": "https://github.com/jschlatow/taskopen"
   },
@@ -8678,7 +8658,7 @@
       "kantord"
     ],
     "rating": 234,
-    "updated": "2026-11-30",
+    "updated": "2026-12-04",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -8737,7 +8717,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2162,
+    "rating": 2161,
     "updated": "2026-11-29",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -9877,7 +9857,7 @@
     "owner": [
       "maralorn"
     ],
-    "rating": 18,
+    "rating": 19,
     "updated": "2026-11-25",
     "url": "https://github.com/maralorn/haskell-taskwarrior"
   },
@@ -12554,7 +12534,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13352,7 +13332,7 @@
       "snonux"
     ],
     "rating": 2,
-    "updated": "2026-11-27",
+    "updated": "2026-12-04",
     "url": "https://github.com/snonux/tasksamurai"
   },
   {
@@ -13732,7 +13712,7 @@
     "owner": [
       "sznicolas"
     ],
-    "rating": 4,
+    "rating": 3,
     "updated": "2026-05-31",
     "url": "https://github.com/sznicolas/taskmajor"
   },
@@ -13832,7 +13812,7 @@
     "owner": [
       "taskvanguard"
     ],
-    "rating": 46,
+    "rating": 45,
     "updated": "2026-02-07",
     "url": "https://github.com/taskvanguard/taskvanguard"
   },
@@ -14573,7 +14553,7 @@
       "uroybd"
     ],
     "rating": 4,
-    "updated": "2026-12-01",
+    "updated": "2026-12-05",
     "url": "https://github.com/uroybd/Meghnaad"
   },
   {
@@ -14672,7 +14652,7 @@
     "owner": [
       "vit-project"
     ],
-    "rating": 589,
+    "rating": 590,
     "updated": "2026-11-10",
     "url": "https://github.com/vit-project/vit"
   },
