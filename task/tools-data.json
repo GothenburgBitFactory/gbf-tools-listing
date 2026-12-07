@@ -576,7 +576,7 @@
     "owner": [
       "CCExtractor"
     ],
-    "rating": 246,
+    "rating": 247,
     "updated": "2026-10-09",
     "url": "https://github.com/CCExtractor/taskwarrior-flutter"
   },
@@ -738,7 +738,7 @@
       "DCsunset"
     ],
     "rating": 262,
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
   {
@@ -1217,7 +1217,7 @@
       "GothenburgBitFactory"
     ],
     "rating": 826,
-    "updated": "2026-12-01",
+    "updated": "2026-12-06",
     "url": "https://github.com/GothenburgBitFactory/bugwarrior"
   },
   {
@@ -1995,7 +1995,7 @@
       "PM7Task"
     ],
     "rating": 0,
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "url": "https://github.com/PM7Task/TaskServer"
   },
   {
@@ -4298,7 +4298,7 @@
       "brokenpip3"
     ],
     "rating": 74,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "url": "https://github.com/brokenpip3/fatto"
   },
   {
@@ -4317,7 +4317,7 @@
     "owner": [
       "brp-optics"
     ],
-    "rating": 5,
+    "rating": 6,
     "updated": "2020-06-19",
     "url": "https://github.com/brp-optics/taskmc"
   },
@@ -4358,7 +4358,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -5235,7 +5235,7 @@
     "owner": [
       "codehivetx"
     ],
-    "rating": 3,
+    "rating": 4,
     "updated": "2024-04-02",
     "url": "https://github.com/codehivetx/dock-warrior"
   },
@@ -8095,7 +8095,7 @@
       "jfishe"
     ],
     "rating": 0,
-    "updated": "2026-11-29",
+    "updated": "2026-12-06",
     "url": "https://github.com/jfishe/tinted-taskwarrior"
   },
   {
@@ -8697,8 +8697,8 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2162,
-    "updated": "2026-11-29",
+    "rating": 2163,
+    "updated": "2026-12-06",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
   {
@@ -9218,7 +9218,7 @@
       "lbesnard"
     ],
     "rating": 23,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "url": "https://github.com/lbesnard/task-tui"
   },
   {
@@ -9420,6 +9420,26 @@
     "rating": 0,
     "updated": "2017-04-16",
     "url": "https://github.com/lineCode/TaskServer"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "injecting trello steroids to taskwarrior",
+    "dormant": true,
+    "language": [
+      "N/A"
+    ],
+    "license": "MIT License",
+    "name": "battleground",
+    "owner": [
+      "linkux-it"
+    ],
+    "rating": 1,
+    "updated": "2015-06-27",
+    "url": "https://github.com/linkux-it/battleground"
   },
   {
     "archived": false,
@@ -10258,26 +10278,6 @@
     "rating": 1,
     "updated": "2026-09-24",
     "url": "https://github.com/mbastakis/sisyphus"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "Calendar tui with taskwarrior integration",
-    "dormant": true,
-    "language": [
-      "Rust"
-    ],
-    "license": null,
-    "name": "taskcalrs",
-    "owner": [
-      "mbpowers"
-    ],
-    "rating": 0,
-    "updated": "2022-01-24",
-    "url": "https://github.com/mbpowers/taskcalrs"
   },
   {
     "archived": false,
@@ -11716,7 +11716,7 @@
       "omniwaifu"
     ],
     "rating": 13,
-    "updated": "2026-12-03",
+    "updated": "2026-12-06",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -12534,7 +12534,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13765,7 +13765,7 @@
     "description": "Android frontend for Taskwarrior",
     "dormant": false,
     "language": [
-      "Dart"
+      "Rust"
     ],
     "license": "GNU General Public License v3.0",
     "name": "taskdroid",
@@ -13773,7 +13773,7 @@
       "taskdroid"
     ],
     "rating": 28,
-    "updated": "2026-11-16",
+    "updated": "2026-12-07",
     "url": "https://github.com/taskdroid/taskdroid"
   },
   {
@@ -13897,7 +13897,7 @@
     "url": "https://github.com/tbabej/taskwiki"
   },
   {
-    "archived": false,
+    "archived": true,
     "category": [
       "taskserver",
       "taskwarrior2"
