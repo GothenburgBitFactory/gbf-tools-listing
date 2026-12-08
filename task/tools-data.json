@@ -737,7 +737,7 @@
     "owner": [
       "DCsunset"
     ],
-    "rating": 262,
+    "rating": 263,
     "updated": "2026-12-07",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
@@ -1206,7 +1206,7 @@
       "taskwarrior2",
       "taskwarrior3"
     ],
-    "description": "Pull github, bitbucket, and trac issues into taskwarrior",
+    "description": "Pull from issue trackers into taskwarrior",
     "dormant": false,
     "language": [
       "Python"
@@ -1995,7 +1995,7 @@
       "PM7Task"
     ],
     "rating": 0,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "url": "https://github.com/PM7Task/TaskServer"
   },
   {
@@ -10285,6 +10285,26 @@
       "taskserver",
       "taskwarrior2"
     ],
+    "description": "Calendar tui with taskwarrior integration",
+    "dormant": true,
+    "language": [
+      "Rust"
+    ],
+    "license": null,
+    "name": "taskcalrs",
+    "owner": [
+      "mbpowers"
+    ],
+    "rating": 0,
+    "updated": "2022-01-24",
+    "url": "https://github.com/mbpowers/taskcalrs"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
     "description": "A simple MCP Server for Taskwarrior",
     "dormant": false,
     "language": [
@@ -11279,26 +11299,6 @@
     "url": "https://github.com/nerab/twmail"
   },
   {
-    "archived": true,
-    "category": [
-      "taskwarrior2",
-      "taskwarrior3"
-    ],
-    "description": "Helpers for writing TaskWarrior tests in Ruby",
-    "dormant": true,
-    "language": [
-      "Ruby"
-    ],
-    "license": "MIT License",
-    "name": "twtest",
-    "owner": [
-      "nerab"
-    ],
-    "rating": 0,
-    "updated": "2021-04-30",
-    "url": "https://github.com/nerab/twtest"
-  },
-  {
     "archived": false,
     "category": [
       "taskwarrior2",
@@ -11715,7 +11715,7 @@
     "owner": [
       "omniwaifu"
     ],
-    "rating": 13,
+    "rating": 14,
     "updated": "2026-12-06",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
@@ -12534,7 +12534,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -14353,7 +14353,7 @@
       "trev-dev"
     ],
     "rating": 16,
-    "updated": "2024-06-08",
+    "updated": "2026-12-08",
     "url": "https://github.com/trev-dev/timew-billable"
   },
   {
@@ -14795,6 +14795,26 @@
     "rating": 3,
     "updated": "2012-07-06",
     "url": "https://github.com/wichtounet/taskwarrior-php"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskwarrior2",
+      "taskwarrior3"
+    ],
+    "description": "Sync Calendar Meetings to Taskwarrior so you don't forget about them.",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-calsync",
+    "owner": [
+      "williamhatcher"
+    ],
+    "rating": 1,
+    "updated": "2026-12-08",
+    "url": "https://github.com/williamhatcher/taskwarrior-calsync"
   },
   {
     "archived": false,
