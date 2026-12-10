@@ -304,6 +304,26 @@
   {
     "archived": false,
     "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": null,
+    "dormant": false,
+    "language": [
+      "TypeScript"
+    ],
+    "license": null,
+    "name": "taskwarrior-task-management-skill",
+    "owner": [
+      "Adictya"
+    ],
+    "rating": 0,
+    "updated": "2026-04-13",
+    "url": "https://github.com/Adictya/taskwarrior-task-management-skill"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskwarrior2",
       "taskwarrior3"
     ],
@@ -576,7 +596,7 @@
     "owner": [
       "CCExtractor"
     ],
-    "rating": 247,
+    "rating": 246,
     "updated": "2026-10-09",
     "url": "https://github.com/CCExtractor/taskwarrior-flutter"
   },
@@ -1995,7 +2015,7 @@
       "PM7Task"
     ],
     "rating": 0,
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "url": "https://github.com/PM7Task/TaskServer"
   },
   {
@@ -4298,7 +4318,7 @@
       "brokenpip3"
     ],
     "rating": 74,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "url": "https://github.com/brokenpip3/fatto"
   },
   {
@@ -4975,7 +4995,7 @@
     "owner": [
       "cmdock"
     ],
-    "rating": 9,
+    "rating": 8,
     "updated": "2026-06-11",
     "url": "https://github.com/cmdock/server"
   },
@@ -6756,7 +6776,7 @@
       "garybgenett"
     ],
     "rating": 17,
-    "updated": "2026-11-17",
+    "updated": "2026-12-10",
     "url": "https://github.com/garybgenett/tasks"
   },
   {
@@ -8041,6 +8061,26 @@
   {
     "archived": false,
     "category": [
+      "taskwarrior2",
+      "taskwarrior3"
+    ],
+    "description": "Manage Taskwarrior tasks in AI chat",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": "BSD 2-Clause \"Simplified\" License",
+    "name": "taskscout",
+    "owner": [
+      "jeremyreeder"
+    ],
+    "rating": 1,
+    "updated": "2026-12-10",
+    "url": "https://github.com/jeremyreeder/taskscout"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskserver",
       "taskwarrior2"
     ],
@@ -8497,7 +8537,7 @@
     "owner": [
       "jschlatow"
     ],
-    "rating": 439,
+    "rating": 440,
     "updated": "2026-05-21",
     "url": "https://github.com/jschlatow/taskopen"
   },
@@ -8638,7 +8678,7 @@
       "kantord"
     ],
     "rating": 234,
-    "updated": "2026-12-06",
+    "updated": "2026-12-10",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -9427,26 +9467,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "injecting trello steroids to taskwarrior",
-    "dormant": true,
-    "language": [
-      "N/A"
-    ],
-    "license": "MIT License",
-    "name": "battleground",
-    "owner": [
-      "linkux-it"
-    ],
-    "rating": 1,
-    "updated": "2015-06-27",
-    "url": "https://github.com/linkux-it/battleground"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A taskwarrior hook that enables automatic and multi-line annotations.",
     "dormant": false,
     "language": [
@@ -9477,8 +9497,8 @@
     "owner": [
       "linuxcaffe"
     ],
-    "rating": 1,
-    "updated": "2026-11-29",
+    "rating": 2,
+    "updated": "2026-12-10",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -10076,7 +10096,7 @@
     "owner": [
       "matt-snider"
     ],
-    "rating": 19,
+    "rating": 20,
     "updated": "2026-04-13",
     "url": "https://github.com/matt-snider/todoist-taskwarrior"
   },
@@ -10236,7 +10256,7 @@
       "maxjoehnk"
     ],
     "rating": 27,
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "url": "https://github.com/maxjoehnk/sidenotes"
   },
   {
@@ -10278,26 +10298,6 @@
     "rating": 1,
     "updated": "2026-09-24",
     "url": "https://github.com/mbastakis/sisyphus"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "Calendar tui with taskwarrior integration",
-    "dormant": true,
-    "language": [
-      "Rust"
-    ],
-    "license": null,
-    "name": "taskcalrs",
-    "owner": [
-      "mbpowers"
-    ],
-    "rating": 0,
-    "updated": "2022-01-24",
-    "url": "https://github.com/mbpowers/taskcalrs"
   },
   {
     "archived": false,
@@ -12534,7 +12534,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -14132,7 +14132,7 @@
     "owner": [
       "tmahmood"
     ],
-    "rating": 212,
+    "rating": 213,
     "updated": "2026-11-23",
     "url": "https://github.com/tmahmood/taskwarrior-web"
   },
@@ -14813,7 +14813,7 @@
       "williamhatcher"
     ],
     "rating": 1,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "url": "https://github.com/williamhatcher/taskwarrior-calsync"
   },
   {
