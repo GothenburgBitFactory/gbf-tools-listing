@@ -737,7 +737,7 @@
     "owner": [
       "DCsunset"
     ],
-    "rating": 263,
+    "rating": 264,
     "updated": "2026-12-07",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
@@ -978,7 +978,7 @@
       "Eckii24"
     ],
     "rating": 0,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "url": "https://github.com/Eckii24/taskwarrior-web"
   },
   {
@@ -6262,6 +6262,26 @@
   {
     "archived": false,
     "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "MCP server exposing a synced Taskwarrior replica (plus read-only Timewarrior reports) behind single-user OAuth, on AWS Lambda",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-mcp",
+    "owner": [
+      "espg"
+    ],
+    "rating": 0,
+    "updated": "2026-12-12",
+    "url": "https://github.com/espg/taskwarrior-mcp"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskwarrior2",
       "taskwarrior3"
     ],
@@ -7078,26 +7098,6 @@
     "rating": 0,
     "updated": "2026-03-21",
     "url": "https://github.com/hdp1972be-svg/taskwarrior-build"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": null,
-    "dormant": false,
-    "language": [
-      "Shell"
-    ],
-    "license": null,
-    "name": "taskwarrior-tui-build-repo",
-    "owner": [
-      "hdp1972be-svg"
-    ],
-    "rating": 0,
-    "updated": "2026-03-22",
-    "url": "https://github.com/hdp1972be-svg/taskwarrior-tui-build-repo"
   },
   {
     "archived": false,
@@ -8035,7 +8035,7 @@
       "jeremyreeder"
     ],
     "rating": 1,
-    "updated": "2026-12-10",
+    "updated": "2026-12-12",
     "url": "https://github.com/jeremyreeder/taskscout"
   },
   {
@@ -8638,7 +8638,7 @@
       "kantord"
     ],
     "rating": 234,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -10265,26 +10265,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "Calendar tui with taskwarrior integration",
-    "dormant": true,
-    "language": [
-      "Rust"
-    ],
-    "license": null,
-    "name": "taskcalrs",
-    "owner": [
-      "mbpowers"
-    ],
-    "rating": 0,
-    "updated": "2022-01-24",
-    "url": "https://github.com/mbpowers/taskcalrs"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A simple MCP Server for Taskwarrior",
     "dormant": false,
     "language": [
@@ -10984,26 +10964,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "a application wrapper for taskwarrior terminal application",
-    "dormant": false,
-    "language": [
-      "Shell"
-    ],
-    "license": null,
-    "name": "Wrapper_for_TaskWarrior",
-    "owner": [
-      "muazzammullah"
-    ],
-    "rating": 0,
-    "updated": "2023-12-30",
-    "url": "https://github.com/muazzammullah/Wrapper_for_TaskWarrior"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A tool to interact with taskwarrior quicklky",
     "dormant": true,
     "language": [
@@ -11696,7 +11656,7 @@
       "omniwaifu"
     ],
     "rating": 13,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -13332,8 +13292,28 @@
       "snonux"
     ],
     "rating": 2,
-    "updated": "2026-12-10",
+    "updated": "2026-12-12",
     "url": "https://github.com/snonux/tasksamurai"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "a script for taskwarrior that makes recur task flexible, this script will only reset the timer when task is completed overdue.",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "name": "taskwarrior-flexible-recur",
+    "owner": [
+      "solar-song"
+    ],
+    "rating": 0,
+    "updated": "2026-12-12",
+    "url": "https://github.com/solar-song/taskwarrior-flexible-recur"
   },
   {
     "archived": true,
@@ -13494,6 +13474,26 @@
     "rating": 2,
     "updated": "2026-01-18",
     "url": "https://github.com/stephen94125/fish-taskwarrior-cn"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": null,
+    "dormant": false,
+    "language": [
+      "JavaScript"
+    ],
+    "license": null,
+    "name": "taskServer",
+    "owner": [
+      "stgolovin"
+    ],
+    "rating": 0,
+    "updated": "2026-12-12",
+    "url": "https://github.com/stgolovin/taskServer"
   },
   {
     "archived": false,
@@ -13773,7 +13773,7 @@
       "taskdroid"
     ],
     "rating": 26,
-    "updated": "2026-12-07",
+    "updated": "2026-12-12",
     "url": "https://github.com/taskdroid/taskdroid"
   },
   {
