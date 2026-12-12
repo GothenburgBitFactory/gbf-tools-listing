@@ -1265,7 +1265,7 @@
       "crossbone-magister"
     ],
     "rating": 1,
-    "updated": "2026-03-31",
+    "updated": "2026-12-12",
     "url": "https://github.com/crossbone-magister/timewlib"
   },
   {
@@ -1457,6 +1457,25 @@
     "rating": 5,
     "updated": "2024-02-21",
     "url": "https://github.com/eliasCVII/timew.nvim"
+  },
+  {
+    "archived": false,
+    "category": [
+      "timewarrior"
+    ],
+    "description": "MCP server exposing a synced Taskwarrior replica (plus read-only Timewarrior reports) behind single-user OAuth, on AWS Lambda",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-mcp",
+    "owner": [
+      "espg"
+    ],
+    "rating": 0,
+    "updated": "2026-12-12",
+    "url": "https://github.com/espg/taskwarrior-mcp"
   },
   {
     "archived": false,
@@ -2139,7 +2158,7 @@
       "mconstant"
     ],
     "rating": 0,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "url": "https://github.com/mconstant/cronicle"
   },
   {
@@ -3032,7 +3051,7 @@
       "timewarrior-synchronize"
     ],
     "rating": 31,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "url": "https://github.com/timewarrior-synchronize/timew-sync-client"
   },
   {
@@ -3070,7 +3089,7 @@
       "tobixen"
     ],
     "rating": 0,
-    "updated": "2026-12-03",
+    "updated": "2026-12-12",
     "url": "https://github.com/tobixen/aw-export-timewarrior"
   },
   {
