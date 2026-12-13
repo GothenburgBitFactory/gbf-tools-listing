@@ -1901,6 +1901,26 @@
   {
     "archived": false,
     "category": [
+      "taskwarrior2",
+      "taskwarrior3"
+    ],
+    "description": "Capture tasks and searchable notes by voice or text, right from your terminal",
+    "dormant": false,
+    "language": [
+      "Rust"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-asr",
+    "owner": [
+      "NicolasSchuler"
+    ],
+    "rating": 0,
+    "updated": "2026-12-13",
+    "url": "https://github.com/NicolasSchuler/taskwarrior-asr"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskserver",
       "taskwarrior2"
     ],
@@ -1995,7 +2015,7 @@
       "PM7Task"
     ],
     "rating": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-13",
     "url": "https://github.com/PM7Task/TaskServer"
   },
   {
@@ -4244,26 +4264,6 @@
   {
     "archived": false,
     "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "My ~/.taskrc file for taskwarrior",
-    "dormant": true,
-    "language": [
-      "N/A"
-    ],
-    "license": "GNU General Public License v3.0",
-    "name": "taskrc",
-    "owner": [
-      "brieashley"
-    ],
-    "rating": 0,
-    "updated": "2016-04-23",
-    "url": "https://github.com/brieashley/taskrc"
-  },
-  {
-    "archived": false,
-    "category": [
       "taskwarrior2",
       "taskwarrior3"
     ],
@@ -4277,7 +4277,7 @@
     "owner": [
       "brokenpip3"
     ],
-    "rating": 74,
+    "rating": 75,
     "updated": "2026-12-08",
     "url": "https://github.com/brokenpip3/fatto"
   },
@@ -8001,13 +8001,13 @@
   {
     "archived": false,
     "category": [
-      "taskserver",
-      "taskwarrior2"
+      "taskwarrior2",
+      "taskwarrior3"
     ],
-    "description": "A localized wrapper for Taskwarrior",
-    "dormant": true,
+    "description": "A localized wrapper for Taskwarrior, in 5 languages",
+    "dormant": false,
     "language": [
-      "Python"
+      "Shell"
     ],
     "license": null,
     "name": "tasklocale",
@@ -8015,7 +8015,7 @@
       "jeremyreeder"
     ],
     "rating": 0,
-    "updated": "2018-02-21",
+    "updated": "2026-12-13",
     "url": "https://github.com/jeremyreeder/tasklocale"
   },
   {
@@ -8035,7 +8035,7 @@
       "jeremyreeder"
     ],
     "rating": 1,
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "url": "https://github.com/jeremyreeder/taskscout"
   },
   {
@@ -8095,7 +8095,7 @@
       "jfishe"
     ],
     "rating": 0,
-    "updated": "2026-12-06",
+    "updated": "2026-12-13",
     "url": "https://github.com/jfishe/tinted-taskwarrior"
   },
   {
@@ -8637,7 +8637,7 @@
     "owner": [
       "kantord"
     ],
-    "rating": 234,
+    "rating": 233,
     "updated": "2026-12-12",
     "url": "https://github.com/kantord/blogtato"
   },
@@ -9778,7 +9778,7 @@
       "mainframev"
     ],
     "rating": 5,
-    "updated": "2026-06-27",
+    "updated": "2026-12-13",
     "url": "https://github.com/mainframev/task2habitica-rs"
   },
   {
@@ -11656,7 +11656,7 @@
       "omniwaifu"
     ],
     "rating": 13,
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -12494,7 +12494,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13492,7 +13492,7 @@
       "stgolovin"
     ],
     "rating": 0,
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "url": "https://github.com/stgolovin/taskServer"
   },
   {
