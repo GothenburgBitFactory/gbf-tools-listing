@@ -978,7 +978,7 @@
       "Eckii24"
     ],
     "rating": 0,
-    "updated": "2026-12-12",
+    "updated": "2026-12-14",
     "url": "https://github.com/Eckii24/taskwarrior-web"
   },
   {
@@ -4278,7 +4278,7 @@
       "brokenpip3"
     ],
     "rating": 75,
-    "updated": "2026-12-08",
+    "updated": "2026-12-14",
     "url": "https://github.com/brokenpip3/fatto"
   },
   {
@@ -6245,26 +6245,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "A collection of Taskwarrior hooks",
-    "dormant": false,
-    "language": [
-      "Python"
-    ],
-    "license": null,
-    "name": "tw-hooks",
-    "owner": [
-      "erioldman"
-    ],
-    "rating": 0,
-    "updated": "2026-12-01",
-    "url": "https://github.com/erioldman/tw-hooks"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "MCP server exposing a synced Taskwarrior replica (plus read-only Timewarrior reports) behind single-user OAuth, on AWS Lambda",
     "dormant": false,
     "language": [
@@ -8014,14 +7994,13 @@
     "owner": [
       "jeremyreeder"
     ],
-    "rating": 0,
-    "updated": "2026-12-13",
+    "rating": 1,
+    "updated": "2026-12-14",
     "url": "https://github.com/jeremyreeder/tasklocale"
   },
   {
     "archived": false,
     "category": [
-      "taskwarrior2",
       "taskwarrior3"
     ],
     "description": "Manage Taskwarrior tasks in AI chat",
@@ -8035,7 +8014,7 @@
       "jeremyreeder"
     ],
     "rating": 1,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "url": "https://github.com/jeremyreeder/taskscout"
   },
   {
@@ -8638,7 +8617,7 @@
       "kantord"
     ],
     "rating": 233,
-    "updated": "2026-12-12",
+    "updated": "2026-12-14",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -8698,7 +8677,7 @@
       "kdheepak"
     ],
     "rating": 2163,
-    "updated": "2026-12-06",
+    "updated": "2026-12-13",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
   {
@@ -9778,7 +9757,7 @@
       "mainframev"
     ],
     "rating": 5,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "url": "https://github.com/mainframev/task2habitica-rs"
   },
   {
@@ -11117,6 +11096,26 @@
     "rating": 1,
     "updated": "2022-12-20",
     "url": "https://github.com/nbossard/vim-taskwarrior-conf"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Taskwarrior 3 and TaskChampion workflow tools over MCP stdio",
+    "dormant": false,
+    "language": [
+      "JavaScript"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-mcp",
+    "owner": [
+      "ncdlabs"
+    ],
+    "rating": 0,
+    "updated": "2026-12-14",
+    "url": "https://github.com/ncdlabs/taskwarrior-mcp"
   },
   {
     "archived": false,
@@ -12494,7 +12493,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13312,7 +13311,7 @@
       "solar-song"
     ],
     "rating": 0,
-    "updated": "2026-12-12",
+    "updated": "2026-12-14",
     "url": "https://github.com/solar-song/taskwarrior-flexible-recur"
   },
   {
@@ -13492,7 +13491,7 @@
       "stgolovin"
     ],
     "rating": 0,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "url": "https://github.com/stgolovin/taskServer"
   },
   {
@@ -14273,7 +14272,7 @@
       "tomfbush"
     ],
     "rating": 0,
-    "updated": "2026-10-22",
+    "updated": "2026-12-14",
     "url": "https://github.com/tomfbush/taskwarrior-tools"
   },
   {
