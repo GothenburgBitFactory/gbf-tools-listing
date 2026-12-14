@@ -1122,7 +1122,7 @@
       "timewarrior"
     ],
     "description": "A Timewarrior extension to calculate earliest start and latest end.",
-    "dormant": false,
+    "dormant": true,
     "language": [
       "Go"
     ],
