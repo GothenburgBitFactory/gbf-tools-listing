@@ -2015,7 +2015,7 @@
       "PM7Task"
     ],
     "rating": 0,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "url": "https://github.com/PM7Task/TaskServer"
   },
   {
@@ -4338,7 +4338,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-15",
+    "updated": "2026-12-17",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -4598,7 +4598,7 @@
       "catanadj"
     ],
     "rating": 1,
-    "updated": "2026-10-04",
+    "updated": "2026-12-16",
     "url": "https://github.com/catanadj/taskwarrior-tnt"
   },
   {
@@ -4955,7 +4955,7 @@
     "owner": [
       "cmdock"
     ],
-    "rating": 8,
+    "rating": 9,
     "updated": "2026-06-11",
     "url": "https://github.com/cmdock/server"
   },
@@ -6942,6 +6942,25 @@
   {
     "archived": false,
     "category": [
+      "taskwarrior3"
+    ],
+    "description": "Manage Taskwarrior tasks in AI chat",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": "BSD 2-Clause \"Simplified\" License",
+    "name": "taskscout",
+    "owner": [
+      "gridscoutnet"
+    ],
+    "rating": 1,
+    "updated": "2026-12-16",
+    "url": "https://github.com/gridscoutnet/taskscout"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskserver",
       "taskwarrior2"
     ],
@@ -7987,7 +8006,7 @@
     "description": "A localized wrapper for Taskwarrior, in 5 languages",
     "dormant": false,
     "language": [
-      "Shell"
+      "Python"
     ],
     "license": null,
     "name": "tasklocale",
@@ -7995,27 +8014,8 @@
       "jeremyreeder"
     ],
     "rating": 1,
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "url": "https://github.com/jeremyreeder/tasklocale"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskwarrior3"
-    ],
-    "description": "Manage Taskwarrior tasks in AI chat",
-    "dormant": false,
-    "language": [
-      "Python"
-    ],
-    "license": "BSD 2-Clause \"Simplified\" License",
-    "name": "taskscout",
-    "owner": [
-      "jeremyreeder"
-    ],
-    "rating": 1,
-    "updated": "2026-12-16",
-    "url": "https://github.com/jeremyreeder/taskscout"
   },
   {
     "archived": false,
@@ -8676,7 +8676,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2164,
+    "rating": 2165,
     "updated": "2026-12-13",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -11655,7 +11655,7 @@
       "omniwaifu"
     ],
     "rating": 14,
-    "updated": "2026-12-13",
+    "updated": "2026-12-16",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -12493,7 +12493,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13491,7 +13491,7 @@
       "stgolovin"
     ],
     "rating": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "url": "https://github.com/stgolovin/taskServer"
   },
   {
@@ -14933,6 +14933,26 @@
     "rating": 18,
     "updated": "2026-03-06",
     "url": "https://github.com/xingheng/taskwarrior-data"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "fork of taskwarrior",
+    "dormant": false,
+    "language": [
+      "C++"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior",
+    "owner": [
+      "xjessecodex"
+    ],
+    "rating": 0,
+    "updated": "2026-12-17",
+    "url": "https://github.com/xjessecodex/taskwarrior"
   },
   {
     "archived": false,
