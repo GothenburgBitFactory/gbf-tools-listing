@@ -1198,7 +1198,7 @@
       "timewarrior"
     ],
     "description": "A Timewarrior extension to calculate total time spent on each tag.",
-    "dormant": false,
+    "dormant": true,
     "language": [
       "Go"
     ],
