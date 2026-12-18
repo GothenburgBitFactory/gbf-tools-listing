@@ -1754,7 +1754,7 @@
     "owner": [
       "MattHandzel"
     ],
-    "rating": 36,
+    "rating": 37,
     "updated": "2026-08-16",
     "url": "https://github.com/MattHandzel/taskwarrior.nvim"
   },
@@ -1915,7 +1915,7 @@
       "NicolasSchuler"
     ],
     "rating": 0,
-    "updated": "2026-12-13",
+    "updated": "2026-12-17",
     "url": "https://github.com/NicolasSchuler/taskwarrior-asr"
   },
   {
@@ -4278,7 +4278,7 @@
       "brokenpip3"
     ],
     "rating": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "url": "https://github.com/brokenpip3/fatto"
   },
   {
@@ -4558,7 +4558,7 @@
       "catanadj"
     ],
     "rating": 32,
-    "updated": "2026-12-01",
+    "updated": "2026-12-17",
     "url": "https://github.com/catanadj/taskwarrior-nautical"
   },
   {
@@ -5736,7 +5736,7 @@
       "djotaku"
     ],
     "rating": 4,
-    "updated": "2026-04-19",
+    "updated": "2026-12-18",
     "url": "https://github.com/djotaku/taskwarrior_web"
   },
   {
@@ -6942,6 +6942,26 @@
   {
     "archived": false,
     "category": [
+      "taskwarrior2",
+      "taskwarrior3"
+    ],
+    "description": "A localized wrapper for Taskwarrior, in 5 languages",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "name": "tasklocale",
+    "owner": [
+      "gridscoutnet"
+    ],
+    "rating": 1,
+    "updated": "2026-12-18",
+    "url": "https://github.com/gridscoutnet/tasklocale"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskwarrior3"
     ],
     "description": "Manage Taskwarrior tasks in AI chat",
@@ -6955,7 +6975,7 @@
       "gridscoutnet"
     ],
     "rating": 1,
-    "updated": "2026-12-16",
+    "updated": "2026-12-18",
     "url": "https://github.com/gridscoutnet/taskscout"
   },
   {
@@ -8000,26 +8020,6 @@
   {
     "archived": false,
     "category": [
-      "taskwarrior2",
-      "taskwarrior3"
-    ],
-    "description": "A localized wrapper for Taskwarrior, in 5 languages",
-    "dormant": false,
-    "language": [
-      "Python"
-    ],
-    "license": null,
-    "name": "tasklocale",
-    "owner": [
-      "jeremyreeder"
-    ],
-    "rating": 1,
-    "updated": "2026-12-17",
-    "url": "https://github.com/jeremyreeder/tasklocale"
-  },
-  {
-    "archived": false,
-    "category": [
       "taskserver",
       "taskwarrior2"
     ],
@@ -8074,7 +8074,7 @@
       "jfishe"
     ],
     "rating": 0,
-    "updated": "2026-12-13",
+    "updated": "2026-12-17",
     "url": "https://github.com/jfishe/tinted-taskwarrior"
   },
   {
@@ -9757,7 +9757,7 @@
       "mainframev"
     ],
     "rating": 5,
-    "updated": "2026-12-15",
+    "updated": "2026-12-17",
     "url": "https://github.com/mainframev/task2habitica-rs"
   },
   {
@@ -10903,26 +10903,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "Boilerplate code for writing Taskwarrior hooks in Golang",
-    "dormant": true,
-    "language": [
-      "Go"
-    ],
-    "license": null,
-    "name": "go-taskwarrior-hook-boilerplate",
-    "owner": [
-      "msemjan"
-    ],
-    "rating": 1,
-    "updated": "2023-03-12",
-    "url": "https://github.com/msemjan/go-taskwarrior-hook-boilerplate"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "Task Warrior Server",
     "dormant": true,
     "language": [
@@ -11364,26 +11344,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "Installs taskwarrior-web with ansible",
-    "dormant": true,
-    "language": [
-      "N/A"
-    ],
-    "license": null,
-    "name": "ansible-role-taskwarrior-web",
-    "owner": [
-      "nkakouros-original"
-    ],
-    "rating": 0,
-    "updated": "2019-10-08",
-    "url": "https://github.com/nkakouros-original/ansible-role-taskwarrior-web"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A time schedule report for taskwarrior",
     "dormant": true,
     "language": [
@@ -11655,7 +11615,7 @@
       "omniwaifu"
     ],
     "rating": 14,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -12493,7 +12453,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13293,6 +13253,26 @@
     "rating": 2,
     "updated": "2026-12-15",
     "url": "https://github.com/snonux/tasksamurai"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskwarrior2",
+      "taskwarrior3"
+    ],
+    "description": "Keyboard-first idea/project/task system for Omarchy: thin tq CLI + capture panel over unmodified Taskwarrior",
+    "dormant": false,
+    "language": [
+      "Python"
+    ],
+    "license": "MIT License",
+    "name": "task-idea",
+    "owner": [
+      "snowfox-rubait"
+    ],
+    "rating": 0,
+    "updated": "2026-12-18",
+    "url": "https://github.com/snowfox-rubait/task-idea"
   },
   {
     "archived": false,
