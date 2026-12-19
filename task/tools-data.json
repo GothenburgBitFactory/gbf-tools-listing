@@ -1216,8 +1216,8 @@
     "owner": [
       "GothenburgBitFactory"
     ],
-    "rating": 826,
-    "updated": "2026-12-06",
+    "rating": 827,
+    "updated": "2026-12-18",
     "url": "https://github.com/GothenburgBitFactory/bugwarrior"
   },
   {
@@ -4338,7 +4338,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -5736,7 +5736,7 @@
       "djotaku"
     ],
     "rating": 4,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "https://github.com/djotaku/taskwarrior_web"
   },
   {
@@ -6975,7 +6975,7 @@
       "gridscoutnet"
     ],
     "rating": 1,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "https://github.com/gridscoutnet/taskscout"
   },
   {
@@ -8617,7 +8617,7 @@
       "kantord"
     ],
     "rating": 233,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -8676,7 +8676,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2165,
+    "rating": 2166,
     "updated": "2026-12-13",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -9437,7 +9437,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-15",
+    "updated": "2026-12-18",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -10195,7 +10195,7 @@
       "maxjoehnk"
     ],
     "rating": 27,
-    "updated": "2026-12-09",
+    "updated": "2026-12-18",
     "url": "https://github.com/maxjoehnk/sidenotes"
   },
   {
@@ -11615,7 +11615,7 @@
       "omniwaifu"
     ],
     "rating": 14,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "url": "https://github.com/omniwaifu/taskwarrior-mcp"
   },
   {
@@ -12453,7 +12453,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -14252,7 +14252,7 @@
       "tomfbush"
     ],
     "rating": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-18",
     "url": "https://github.com/tomfbush/taskwarrior-tools"
   },
   {
@@ -14931,7 +14931,7 @@
       "xjessecodex"
     ],
     "rating": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "url": "https://github.com/xjessecodex/taskwarrior"
   },
   {
@@ -15235,6 +15235,26 @@
     "rating": 1,
     "updated": "2025-06-26",
     "url": "https://github.com/zudochkin/taskwarrior-alfredworkflow"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Task management application",
+    "dormant": false,
+    "language": [
+      "N/A"
+    ],
+    "license": null,
+    "name": "TaskServer",
+    "owner": [
+      "zwullki"
+    ],
+    "rating": 0,
+    "updated": "2026-12-18",
+    "url": "https://github.com/zwullki/TaskServer"
   },
   {
     "archived": false,
