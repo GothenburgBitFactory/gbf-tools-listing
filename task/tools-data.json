@@ -118,7 +118,7 @@
       "00sapo"
     ],
     "rating": 2,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "url": "https://github.com/00sapo/taskwarrior-appimage"
   },
   {
@@ -978,7 +978,7 @@
       "Eckii24"
     ],
     "rating": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-20",
     "url": "https://github.com/Eckii24/taskwarrior-web"
   },
   {
@@ -1915,7 +1915,7 @@
       "NicolasSchuler"
     ],
     "rating": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "url": "https://github.com/NicolasSchuler/taskwarrior-asr"
   },
   {
@@ -1974,7 +1974,7 @@
     "owner": [
       "OsamaMahmood"
     ],
-    "rating": 18,
+    "rating": 19,
     "updated": "2026-07-20",
     "url": "https://github.com/OsamaMahmood/lazytask"
   },
@@ -4278,7 +4278,7 @@
       "brokenpip3"
     ],
     "rating": 75,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "url": "https://github.com/brokenpip3/fatto"
   },
   {
@@ -6975,7 +6975,7 @@
       "gridscoutnet"
     ],
     "rating": 1,
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "url": "https://github.com/gridscoutnet/taskscout"
   },
   {
@@ -8616,7 +8616,7 @@
     "owner": [
       "kantord"
     ],
-    "rating": 233,
+    "rating": 234,
     "updated": "2026-12-19",
     "url": "https://github.com/kantord/blogtato"
   },
@@ -9437,7 +9437,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-18",
+    "updated": "2026-12-20",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -9936,7 +9936,7 @@
     "owner": [
       "marriagav"
     ],
-    "rating": 81,
+    "rating": 82,
     "updated": "2026-11-17",
     "url": "https://github.com/marriagav/taskchamp"
   },
@@ -11344,6 +11344,26 @@
       "taskserver",
       "taskwarrior2"
     ],
+    "description": "Installs taskwarrior-web with ansible",
+    "dormant": true,
+    "language": [
+      "N/A"
+    ],
+    "license": null,
+    "name": "ansible-role-taskwarrior-web",
+    "owner": [
+      "nkakouros-original"
+    ],
+    "rating": 0,
+    "updated": "2019-10-08",
+    "url": "https://github.com/nkakouros-original/ansible-role-taskwarrior-web"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
     "description": "A time schedule report for taskwarrior",
     "dormant": true,
     "language": [
@@ -12163,26 +12183,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "simple taskwarrior integration into xmobar",
-    "dormant": true,
-    "language": [
-      "Shell"
-    ],
-    "license": null,
-    "name": "taskmobar",
-    "owner": [
-      "pumpkin-sol"
-    ],
-    "rating": 0,
-    "updated": "2021-12-01",
-    "url": "https://github.com/pumpkin-sol/taskmobar"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "Taskwarrior sync server.",
     "dormant": true,
     "language": [
@@ -12453,7 +12453,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
