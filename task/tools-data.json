@@ -117,8 +117,8 @@
     "owner": [
       "00sapo"
     ],
-    "rating": 2,
-    "updated": "2026-12-20",
+    "rating": 3,
+    "updated": "2026-12-21",
     "url": "https://github.com/00sapo/taskwarrior-appimage"
   },
   {
@@ -738,7 +738,7 @@
       "DCsunset"
     ],
     "rating": 264,
-    "updated": "2026-12-15",
+    "updated": "2026-12-22",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
   {
@@ -1754,7 +1754,7 @@
     "owner": [
       "MattHandzel"
     ],
-    "rating": 37,
+    "rating": 38,
     "updated": "2026-08-16",
     "url": "https://github.com/MattHandzel/taskwarrior.nvim"
   },
@@ -1915,7 +1915,7 @@
       "NicolasSchuler"
     ],
     "rating": 0,
-    "updated": "2026-12-19",
+    "updated": "2026-12-21",
     "url": "https://github.com/NicolasSchuler/taskwarrior-asr"
   },
   {
@@ -4338,7 +4338,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-19",
+    "updated": "2026-12-21",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -5736,7 +5736,7 @@
       "djotaku"
     ],
     "rating": 4,
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://github.com/djotaku/taskwarrior_web"
   },
   {
@@ -6078,6 +6078,26 @@
     "rating": 0,
     "updated": "2014-08-25",
     "url": "https://github.com/edthedev/vit"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Rest API for taskwarrior data",
+    "dormant": false,
+    "language": [
+      "Go"
+    ],
+    "license": null,
+    "name": "task-server",
+    "owner": [
+      "em-jones"
+    ],
+    "rating": 0,
+    "updated": "2025-09-12",
+    "url": "https://github.com/em-jones/task-server"
   },
   {
     "archived": false,
@@ -8617,7 +8637,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2166,
+    "rating": 2167,
     "updated": "2026-12-20",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -11035,7 +11055,7 @@
       "ncdlabs"
     ],
     "rating": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-22",
     "url": "https://github.com/ncdlabs/taskwarrior-mcp"
   },
   {
@@ -11278,26 +11298,6 @@
     "rating": 5,
     "updated": "2021-10-28",
     "url": "https://github.com/nkakouros-original/ansible-role-taskserver"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "Installs taskwarrior-web with ansible",
-    "dormant": true,
-    "language": [
-      "N/A"
-    ],
-    "license": null,
-    "name": "ansible-role-taskwarrior-web",
-    "owner": [
-      "nkakouros-original"
-    ],
-    "rating": 0,
-    "updated": "2019-10-08",
-    "url": "https://github.com/nkakouros-original/ansible-role-taskwarrior-web"
   },
   {
     "archived": false,
@@ -12394,7 +12394,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13421,7 +13421,7 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": null,
+    "description": "A calm, calendar-based task manager: recurring tasks, counters, weekly goals, statistics and push reminders. Node.js + TypeScript + MongoDB with a vanilla ES-module PWA. Live at habitude.ru",
     "dormant": false,
     "language": [
       "JavaScript"
@@ -13432,7 +13432,7 @@
       "stgolovin"
     ],
     "rating": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "url": "https://github.com/stgolovin/taskServer"
   },
   {
@@ -13752,7 +13752,7 @@
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://github.com/taskscout/taskscout"
   },
   {
@@ -14111,7 +14111,7 @@
     "owner": [
       "tmahmood"
     ],
-    "rating": 214,
+    "rating": 213,
     "updated": "2026-11-23",
     "url": "https://github.com/tmahmood/taskwarrior-web"
   },
@@ -14631,7 +14631,7 @@
     "owner": [
       "vit-project"
     ],
-    "rating": 589,
+    "rating": 590,
     "updated": "2026-11-10",
     "url": "https://github.com/vit-project/vit"
   },
