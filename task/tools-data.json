@@ -118,7 +118,7 @@
       "00sapo"
     ],
     "rating": 3,
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://github.com/00sapo/taskwarrior-appimage"
   },
   {
@@ -1915,7 +1915,7 @@
       "NicolasSchuler"
     ],
     "rating": 0,
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "url": "https://github.com/NicolasSchuler/taskwarrior-asr"
   },
   {
@@ -4277,7 +4277,7 @@
     "owner": [
       "brokenpip3"
     ],
-    "rating": 75,
+    "rating": 76,
     "updated": "2026-12-21",
     "url": "https://github.com/brokenpip3/fatto"
   },
@@ -5055,7 +5055,7 @@
     "owner": [
       "coccor"
     ],
-    "rating": 6,
+    "rating": 7,
     "updated": "2025-10-26",
     "url": "https://github.com/coccor/taskwarrior-waybar"
   },
@@ -7116,7 +7116,7 @@
       "hnsstrk"
     ],
     "rating": 1,
-    "updated": "2026-12-06",
+    "updated": "2026-12-22",
     "url": "https://github.com/hnsstrk/taskwarrior-mcp"
   },
   {
@@ -9398,7 +9398,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -11914,7 +11914,7 @@
     "owner": [
       "pirj"
     ],
-    "rating": 1,
+    "rating": 2,
     "updated": "2026-10-26",
     "url": "https://github.com/pirj/taskwarrior-squire"
   },
@@ -12117,6 +12117,26 @@
     "rating": 0,
     "updated": "2018-05-08",
     "url": "https://github.com/psychopenguin/taskd-docker"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "simple taskwarrior integration into xmobar",
+    "dormant": true,
+    "language": [
+      "Shell"
+    ],
+    "license": null,
+    "name": "taskmobar",
+    "owner": [
+      "pumpkin-sol"
+    ],
+    "rating": 0,
+    "updated": "2021-12-01",
+    "url": "https://github.com/pumpkin-sol/taskmobar"
   },
   {
     "archived": false,
@@ -12394,7 +12414,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13232,7 +13252,7 @@
       "snowfox-rubait"
     ],
     "rating": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-22",
     "url": "https://github.com/snowfox-rubait/task-idea"
   },
   {
@@ -13713,7 +13733,7 @@
       "taskdroid"
     ],
     "rating": 26,
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://github.com/taskdroid/taskdroid"
   },
   {
@@ -14931,7 +14951,7 @@
       "xjessecodex"
     ],
     "rating": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-23",
     "url": "https://github.com/xjessecodex/taskwarrior"
   },
   {
