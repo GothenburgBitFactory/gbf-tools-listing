@@ -802,26 +802,6 @@
     "url": "https://github.com/DarkKronicle/tasksmith"
   },
   {
-    "archived": false,
-    "category": [
-      "taskwarrior2",
-      "taskwarrior3"
-    ],
-    "description": "Taskwarrior Time \u2014 Omarchy bar plugin for Taskwarrior + Timewarrior",
-    "dormant": false,
-    "language": [
-      "QML"
-    ],
-    "license": "MIT License",
-    "name": "taskwarrior-time",
-    "owner": [
-      "DataArchitectPro"
-    ],
-    "rating": 1,
-    "updated": "2026-09-29",
-    "url": "https://github.com/DataArchitectPro/taskwarrior-time"
-  },
-  {
     "archived": true,
     "category": [
       "taskwarrior2",
@@ -4338,7 +4318,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-21",
+    "updated": "2026-12-24",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -8638,7 +8618,7 @@
       "kdheepak"
     ],
     "rating": 2167,
-    "updated": "2026-12-20",
+    "updated": "2026-12-24",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
   {
@@ -9398,7 +9378,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -10156,7 +10136,7 @@
       "maxjoehnk"
     ],
     "rating": 27,
-    "updated": "2026-12-18",
+    "updated": "2026-12-23",
     "url": "https://github.com/maxjoehnk/sidenotes"
   },
   {
@@ -11055,7 +11035,7 @@
       "ncdlabs"
     ],
     "rating": 0,
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "url": "https://github.com/ncdlabs/taskwarrior-mcp"
   },
   {
@@ -12141,6 +12121,26 @@
   {
     "archived": false,
     "category": [
+      "taskwarrior2",
+      "taskwarrior3"
+    ],
+    "description": "Taskwarrior Time \u2014 Omarchy bar plugin for Taskwarrior + Timewarrior",
+    "dormant": false,
+    "language": [
+      "QML"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-time",
+    "owner": [
+      "pydbdev"
+    ],
+    "rating": 1,
+    "updated": "2026-09-29",
+    "url": "https://github.com/pydbdev/taskwarrior-time"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskserver",
       "taskwarrior2"
     ],
@@ -12361,6 +12361,26 @@
   {
     "archived": false,
     "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "To-Do MCP Server (Spring AI + Streamable HTTP)",
+    "dormant": false,
+    "language": [
+      "Java"
+    ],
+    "license": null,
+    "name": "taskServer",
+    "owner": [
+      "rk699"
+    ],
+    "rating": 0,
+    "updated": "2026-12-24",
+    "url": "https://github.com/rk699/taskServer"
+  },
+  {
+    "archived": false,
+    "category": [
       "taskwarrior2"
     ],
     "description": "iTask stands for *I*nteractive *Task*warrior. Its a CLI frontend to easier the use of Taskwarrior.",
@@ -12414,7 +12434,7 @@
       "robhowley"
     ],
     "rating": 8,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "url": "https://github.com/robhowley/pi-userland"
   },
   {
@@ -13733,7 +13753,7 @@
       "taskdroid"
     ],
     "rating": 26,
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "url": "https://github.com/taskdroid/taskdroid"
   },
   {
@@ -13772,7 +13792,7 @@
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "url": "https://github.com/taskscout/taskscout"
   },
   {
@@ -14131,7 +14151,7 @@
     "owner": [
       "tmahmood"
     ],
-    "rating": 213,
+    "rating": 214,
     "updated": "2026-11-23",
     "url": "https://github.com/tmahmood/taskwarrior-web"
   },
