@@ -209,25 +209,6 @@
     "category": [
       "timewarrior"
     ],
-    "description": "Taskwarrior Time \u2014 Omarchy bar plugin for Taskwarrior + Timewarrior",
-    "dormant": false,
-    "language": [
-      "QML"
-    ],
-    "license": "MIT License",
-    "name": "taskwarrior-time",
-    "owner": [
-      "DataArchitectPro"
-    ],
-    "rating": 1,
-    "updated": "2026-09-29",
-    "url": "https://github.com/DataArchitectPro/taskwarrior-time"
-  },
-  {
-    "archived": false,
-    "category": [
-      "timewarrior"
-    ],
     "description": "Toggl Desktop-style time tracking and task management bar widget for Omarchy shell (Taskwarrior + Timewarrior)",
     "dormant": false,
     "language": [
@@ -2565,6 +2546,25 @@
     "category": [
       "timewarrior"
     ],
+    "description": "Taskwarrior Time \u2014 Omarchy bar plugin for Taskwarrior + Timewarrior",
+    "dormant": false,
+    "language": [
+      "QML"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-time",
+    "owner": [
+      "pydbdev"
+    ],
+    "rating": 1,
+    "updated": "2026-09-29",
+    "url": "https://github.com/pydbdev/taskwarrior-time"
+  },
+  {
+    "archived": false,
+    "category": [
+      "timewarrior"
+    ],
     "description": "Scripts for using TimeWarrior data for my job",
     "dormant": false,
     "language": [
@@ -2766,7 +2766,7 @@
       "sarnold"
     ],
     "rating": 2,
-    "updated": "2026-12-16",
+    "updated": "2026-12-23",
     "url": "https://github.com/sarnold/timew-addons"
   },
   {
@@ -3108,7 +3108,7 @@
       "tobixen"
     ],
     "rating": 1,
-    "updated": "2026-11-28",
+    "updated": "2026-12-23",
     "url": "https://github.com/tobixen/timewarrior-tools"
   },
   {
