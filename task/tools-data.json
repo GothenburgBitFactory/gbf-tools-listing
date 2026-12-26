@@ -557,7 +557,7 @@
       "CCExtractor"
     ],
     "rating": 36,
-    "updated": "2026-12-05",
+    "updated": "2026-12-26",
     "url": "https://github.com/CCExtractor/ccsync"
   },
   {
@@ -998,7 +998,7 @@
       "Ferroman"
     ],
     "rating": 0,
-    "updated": "2026-11-23",
+    "updated": "2026-12-25",
     "url": "https://github.com/Ferroman/taskwarrior-skill"
   },
   {
@@ -4318,7 +4318,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -4538,7 +4538,7 @@
       "catanadj"
     ],
     "rating": 32,
-    "updated": "2026-12-20",
+    "updated": "2026-12-25",
     "url": "https://github.com/catanadj/taskwarrior-nautical"
   },
   {
@@ -7096,7 +7096,7 @@
       "hnsstrk"
     ],
     "rating": 1,
-    "updated": "2026-12-22",
+    "updated": "2026-12-25",
     "url": "https://github.com/hnsstrk/taskwarrior-mcp"
   },
   {
@@ -8558,7 +8558,7 @@
       "kantord"
     ],
     "rating": 234,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -8617,7 +8617,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2167,
+    "rating": 2168,
     "updated": "2026-12-24",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -9358,7 +9358,7 @@
       "linuxcaffe"
     ],
     "rating": 7,
-    "updated": "2026-11-06",
+    "updated": "2026-12-25",
     "url": "https://github.com/linuxcaffe/annnotate"
   },
   {
@@ -9367,7 +9367,7 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "a collection of cool taskwarrior stuff that works!",
+    "description": "Your whole Taskwarrior, built from parts: hooks, apps, sync and a package manager (tw), the same on every device",
     "dormant": false,
     "language": [
       "C++"
@@ -9378,7 +9378,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-24",
+    "updated": "2026-12-26",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -9438,7 +9438,7 @@
       "linuxcaffe"
     ],
     "rating": 4,
-    "updated": "2026-11-06",
+    "updated": "2026-12-25",
     "url": "https://github.com/linuxcaffe/tw-hledger-add-hook"
   },
   {
@@ -9518,7 +9518,7 @@
       "linuxcaffe"
     ],
     "rating": 6,
-    "updated": "2026-11-06",
+    "updated": "2026-12-25",
     "url": "https://github.com/linuxcaffe/tw-timelog-hook"
   },
   {
@@ -11035,7 +11035,7 @@
       "ncdlabs"
     ],
     "rating": 0,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "url": "https://github.com/ncdlabs/taskwarrior-mcp"
   },
   {
@@ -12783,26 +12783,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "simple ncurses interface to TaskWarrior",
-    "dormant": true,
-    "language": [
-      "Python"
-    ],
-    "license": "GNU General Public License v3.0",
-    "name": "taskhud",
-    "owner": [
-      "semtle"
-    ],
-    "rating": 0,
-    "updated": "2017-02-16",
-    "url": "https://github.com/semtle/taskhud"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A simple plugin that looks for integration taskwarrior to neovim, this plugin doesn't look in remaking the UI of it just integrate it easily",
     "dormant": false,
     "language": [
@@ -13792,7 +13772,7 @@
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "url": "https://github.com/taskscout/taskscout"
   },
   {
@@ -15293,7 +15273,7 @@
       "zwullki"
     ],
     "rating": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-25",
     "url": "https://github.com/zwullki/TaskServer"
   },
   {
