@@ -737,7 +737,7 @@
     "owner": [
       "DCsunset"
     ],
-    "rating": 264,
+    "rating": 265,
     "updated": "2026-12-22",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
@@ -1377,6 +1377,26 @@
     "rating": 2,
     "updated": "2026-09-02",
     "url": "https://github.com/HusnainTaseer/taskwarrior-ui"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "A rewrite of Taskwarrior in PowerShell. Not an official Taskwarrior project.",
+    "dormant": false,
+    "language": [
+      "Rust"
+    ],
+    "license": null,
+    "name": "taskwarrior-powershell",
+    "owner": [
+      "Jaeyong-Cho"
+    ],
+    "rating": 0,
+    "updated": "2026-12-27",
+    "url": "https://github.com/Jaeyong-Cho/taskwarrior-powershell"
   },
   {
     "archived": false,
@@ -2776,7 +2796,7 @@
     "owner": [
       "acebaggins"
     ],
-    "rating": 22,
+    "rating": 23,
     "updated": "2025-04-07",
     "url": "https://github.com/acebaggins/taskwarrior-mcp"
   },
@@ -4257,7 +4277,7 @@
     "owner": [
       "brokenpip3"
     ],
-    "rating": 76,
+    "rating": 77,
     "updated": "2026-12-21",
     "url": "https://github.com/brokenpip3/fatto"
   },
@@ -4318,7 +4338,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -8617,8 +8637,8 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2168,
-    "updated": "2026-12-24",
+    "rating": 2169,
+    "updated": "2026-12-26",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
   {
@@ -9378,7 +9398,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -10755,7 +10775,7 @@
       "mrVanDalo"
     ],
     "rating": 2,
-    "updated": "2026-07-09",
+    "updated": "2026-12-26",
     "url": "https://github.com/mrVanDalo/taskwarrior-flake"
   },
   {
@@ -13252,7 +13272,7 @@
       "snowfox-rubait"
     ],
     "rating": 0,
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "url": "https://github.com/snowfox-rubait/task-idea"
   },
   {
@@ -13753,7 +13773,7 @@
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2026-12-20",
+    "updated": "2026-12-26",
     "url": "https://github.com/taskscout/tasklocale"
   },
   {
@@ -13766,13 +13786,13 @@
     "language": [
       "Python"
     ],
-    "license": "BSD 2-Clause \"Simplified\" License",
+    "license": "GNU Affero General Public License v3.0",
     "name": "taskscout",
     "owner": [
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "url": "https://github.com/taskscout/taskscout"
   },
   {
@@ -15262,10 +15282,10 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "Task management application",
+    "description": null,
     "dormant": false,
     "language": [
-      "N/A"
+      "CSS"
     ],
     "license": null,
     "name": "TaskServer",
@@ -15273,7 +15293,7 @@
       "zwullki"
     ],
     "rating": 0,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "url": "https://github.com/zwullki/TaskServer"
   },
   {
