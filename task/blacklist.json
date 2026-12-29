@@ -63,6 +63,7 @@
     "https://github.com/Iryuu1/TaskServerFront": "is an empty repository",
     "https://github.com/JCilenti/Tasks": "is an empty repository",
     "https://github.com/JYudelson1/TaskServer": "is a project with no relation to Taskserver",
+    "https://github.com/Jaeyong-Cho/taskwarrior-powershell": "is a rewrite of Taskwarrior, not an extension",
     "https://github.com/Jedimasterjohns/TaskServer": "is a project with no relation to Taskserver",
     "https://github.com/Jitsahoo/taskserverautomation": "is a project with no relation to Taskserver",
     "https://github.com/JongilLim/taskserver": "is a project with no relation to Taskserver",
@@ -83,6 +84,7 @@
     "https://github.com/Nitesh7664/taskServer": "is a project with no relation to Taskserver",
     "https://github.com/Olichss/TaskServer": "is a project with no relation to Taskserver",
     "https://github.com/P1NkkY/TaskServer": "is a project with no relation to Taskserver",
+    "https://github.com/PM7Task/TaskServer": "is a project with no relation to Taskwarrior",
     "https://github.com/PabloRuizCuevas/ztask": "is a project with no relation to Taskwarrior",
     "https://github.com/Patizy-tel/taskserver": "is a project with no relation to Taskserver",
     "https://github.com/Pradeep1G/TaskServer": "is a project with no relation to Taskserver",
@@ -282,6 +284,7 @@
     "https://github.com/rawrlolarawr/graphql-express-taskserver": "is a repository with just a readme",
     "https://github.com/remllezrovert/LibreGainz": "is a project inspired by Taskwarrior, but not a tool for it",
     "https://github.com/richj25/Taskserver": "is a project with no relation to Taskserver",
+    "https://github.com/rk699/taskServer": "is a project with no relation to Taskwarrior",
     "https://github.com/roaet/dot-taskwarrior": "is a configuration repo",
     "https://github.com/rocknrollMarc/task": "is a collection of Taskwarrior files",
     "https://github.com/rocknrollMarc/taskwarrior": "is a collection of personal Taskwarrior data",
@@ -305,6 +308,7 @@
     "https://github.com/spanezz/calcli": "is inspired by Taskwarrior, but not a tool for it",
     "https://github.com/ssbarnea/taskwarrior-site-test": "is a table filter experiment for taskwarrior.org",
     "https://github.com/stefanrivas/TaskWarrior": "is an empty repository",
+    "https://github.com/stgolovin/taskServer": "is a project with no relation to Taskwarrior",
     "https://github.com/stubduffy/pytest-examples": "is just a repository for testing Taskwarrior, but not a tool for it",
     "https://github.com/subhraverma/taskServer": "is a project with no relation to Taskserver",
     "https://github.com/superactivedubai/taskserver": "is a project with no relation to Taskserver",
@@ -331,6 +335,7 @@
     "https://github.com/x-cmd-install/taskwarrior": "is just a repo for the x-cmd",
     "https://github.com/x-cmd-install/taskwarrior-tui": "is just a repo for the x-cmd",
     "https://github.com/xeijin/taskwarrior-windows-native": "contains only archive files, no source code",
+    "https://github.com/xjessecodex/taskwarrior": "is a fork of the Taskwarrior project",
     "https://github.com/yahya127/taskServer8": "is a project with no relation to Taskserver",
     "https://github.com/yangzuwei/swoole_task": "is not a TW extension",
     "https://github.com/yashgoyal97/TaskServerPipeline": "is a project with no relation to Taskserver",
@@ -341,5 +346,6 @@
     "https://github.com/yulqen/eden": "is another task tracking tool",
     "https://github.com/zhouchengkho/taskServer": "is a project with no relation to Taskserver",
     "https://github.com/zrc1708/taskServer": "is a project with no relation to Taskserver",
-    "https://github.com/zszszszsz/.config": "seems not related with taskwarrior/taskserver/timewarrior"
+    "https://github.com/zszszszsz/.config": "seems not related with taskwarrior/taskserver/timewarrior",
+    "https://github.com/zwullki/TaskServer": "is a project with no relation to Taskwarrior"
 }
