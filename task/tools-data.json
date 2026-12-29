@@ -118,7 +118,7 @@
       "00sapo"
     ],
     "rating": 3,
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "url": "https://github.com/00sapo/taskwarrior-appimage"
   },
   {
@@ -1915,7 +1915,7 @@
       "NicolasSchuler"
     ],
     "rating": 0,
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "url": "https://github.com/NicolasSchuler/taskwarrior-asr"
   },
   {
@@ -3856,7 +3856,7 @@
     "owner": [
       "bergercookie"
     ],
-    "rating": 627,
+    "rating": 628,
     "updated": "2026-11-15",
     "url": "https://github.com/bergercookie/syncall"
   },
@@ -4242,26 +4242,6 @@
     "url": "https://github.com/brh28/taskwarrior-mcp"
   },
   {
-    "archived": true,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "Docker container for taskwarrior daemon",
-    "dormant": true,
-    "language": [
-      "Shell"
-    ],
-    "license": "GNU General Public License v3.0",
-    "name": "taskd",
-    "owner": [
-      "brianmay"
-    ],
-    "rating": 0,
-    "updated": "2018-05-19",
-    "url": "https://github.com/brianmay/taskd"
-  },
-  {
     "archived": false,
     "category": [
       "taskwarrior2",
@@ -4338,7 +4318,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -8637,8 +8617,8 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2169,
-    "updated": "2026-12-27",
+    "rating": 2170,
+    "updated": "2026-12-29",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
   {
@@ -9398,7 +9378,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -9538,7 +9518,7 @@
       "linuxcaffe"
     ],
     "rating": 6,
-    "updated": "2026-12-25",
+    "updated": "2026-12-28",
     "url": "https://github.com/linuxcaffe/tw-timelog-hook"
   },
   {
@@ -11298,6 +11278,26 @@
     "rating": 5,
     "updated": "2021-10-28",
     "url": "https://github.com/nkakouros-original/ansible-role-taskserver"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Installs taskwarrior-web with ansible",
+    "dormant": true,
+    "language": [
+      "N/A"
+    ],
+    "license": null,
+    "name": "ansible-role-taskwarrior-web",
+    "owner": [
+      "nkakouros-original"
+    ],
+    "rating": 0,
+    "updated": "2019-10-08",
+    "url": "https://github.com/nkakouros-original/ansible-role-taskwarrior-web"
   },
   {
     "archived": false,
@@ -13752,7 +13752,7 @@
     "owner": [
       "taskdroid"
     ],
-    "rating": 26,
+    "rating": 27,
     "updated": "2026-12-24",
     "url": "https://github.com/taskdroid/taskdroid"
   },
@@ -14671,7 +14671,7 @@
     "owner": [
       "vit-project"
     ],
-    "rating": 590,
+    "rating": 591,
     "updated": "2026-11-10",
     "url": "https://github.com/vit-project/vit"
   },
