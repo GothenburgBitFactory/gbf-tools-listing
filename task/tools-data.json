@@ -382,26 +382,6 @@
     "url": "https://github.com/AlexanderBrevig/tree-sitter-task"
   },
   {
-    "archived": true,
-    "category": [
-      "taskwarrior2",
-      "taskwarrior3"
-    ],
-    "description": "An app to defeat procrastination",
-    "dormant": false,
-    "language": [
-      "Python"
-    ],
-    "license": "GNU General Public License v3.0",
-    "name": "just-start",
-    "owner": [
-      "AliGhahraei"
-    ],
-    "rating": 7,
-    "updated": "2024-05-25",
-    "url": "https://github.com/AliGhahraei/just-start"
-  },
-  {
     "archived": false,
     "category": [
       "taskwarrior2",
@@ -738,7 +718,7 @@
       "DCsunset"
     ],
     "rating": 266,
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "url": "https://github.com/DCsunset/taskwarrior-webui"
   },
   {
@@ -1384,26 +1364,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "A rewrite of Taskwarrior in PowerShell. Not an official Taskwarrior project.",
-    "dormant": false,
-    "language": [
-      "Rust"
-    ],
-    "license": null,
-    "name": "taskwarrior-powershell",
-    "owner": [
-      "Jaeyong-Cho"
-    ],
-    "rating": 0,
-    "updated": "2026-12-27",
-    "url": "https://github.com/Jaeyong-Cho/taskwarrior-powershell"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "Taskwarrior is an open-source cross platform command-line task management tool.",
     "dormant": true,
     "language": [
@@ -1997,26 +1957,6 @@
     "rating": 2,
     "updated": "2025-09-10",
     "url": "https://github.com/OzwaldFR/Taskwarrior-JP"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": null,
-    "dormant": false,
-    "language": [
-      "C#"
-    ],
-    "license": null,
-    "name": "TaskServer",
-    "owner": [
-      "PM7Task"
-    ],
-    "rating": 0,
-    "updated": "2026-12-25",
-    "url": "https://github.com/PM7Task/TaskServer"
   },
   {
     "archived": false,
@@ -2636,7 +2576,7 @@
       "Zebradil"
     ],
     "rating": 75,
-    "updated": "2026-10-11",
+    "updated": "2026-12-30",
     "url": "https://github.com/Zebradil/powerline-taskwarrior"
   },
   {
@@ -4242,6 +4182,26 @@
     "url": "https://github.com/brh28/taskwarrior-mcp"
   },
   {
+    "archived": true,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Docker container for taskwarrior daemon",
+    "dormant": true,
+    "language": [
+      "Shell"
+    ],
+    "license": "GNU General Public License v3.0",
+    "name": "taskd",
+    "owner": [
+      "brianmay"
+    ],
+    "rating": 0,
+    "updated": "2018-05-19",
+    "url": "https://github.com/brianmay/taskd"
+  },
+  {
     "archived": false,
     "category": [
       "taskwarrior2",
@@ -4318,7 +4278,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -8617,7 +8577,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2170,
+    "rating": 2171,
     "updated": "2026-12-29",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -9378,7 +9338,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -9438,7 +9398,7 @@
       "linuxcaffe"
     ],
     "rating": 4,
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "url": "https://github.com/linuxcaffe/tw-hledger-add-hook"
   },
   {
@@ -11285,26 +11245,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "Installs taskwarrior-web with ansible",
-    "dormant": true,
-    "language": [
-      "N/A"
-    ],
-    "license": null,
-    "name": "ansible-role-taskwarrior-web",
-    "owner": [
-      "nkakouros-original"
-    ],
-    "rating": 0,
-    "updated": "2019-10-08",
-    "url": "https://github.com/nkakouros-original/ansible-role-taskwarrior-web"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A time schedule report for taskwarrior",
     "dormant": true,
     "language": [
@@ -12381,26 +12321,6 @@
   {
     "archived": false,
     "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "To-Do MCP Server (Spring AI + Streamable HTTP)",
-    "dormant": false,
-    "language": [
-      "Java"
-    ],
-    "license": null,
-    "name": "taskServer",
-    "owner": [
-      "rk699"
-    ],
-    "rating": 0,
-    "updated": "2026-12-24",
-    "url": "https://github.com/rk699/taskServer"
-  },
-  {
-    "archived": false,
-    "category": [
       "taskwarrior2"
     ],
     "description": "iTask stands for *I*nteractive *Task*warrior. Its a CLI frontend to easier the use of Taskwarrior.",
@@ -13454,26 +13374,6 @@
     "rating": 2,
     "updated": "2026-01-18",
     "url": "https://github.com/stephen94125/fish-taskwarrior-cn"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "A calm, calendar-based task manager: recurring tasks, counters, weekly goals, statistics and push reminders. Node.js + TypeScript + MongoDB with a vanilla ES-module PWA. Live at habitude.ru",
-    "dormant": false,
-    "language": [
-      "JavaScript"
-    ],
-    "license": null,
-    "name": "taskServer",
-    "owner": [
-      "stgolovin"
-    ],
-    "rating": 0,
-    "updated": "2026-12-28",
-    "url": "https://github.com/stgolovin/taskServer"
   },
   {
     "archived": false,
@@ -14960,26 +14860,6 @@
       "taskserver",
       "taskwarrior2"
     ],
-    "description": "fork of taskwarrior",
-    "dormant": false,
-    "language": [
-      "C++"
-    ],
-    "license": "MIT License",
-    "name": "taskwarrior",
-    "owner": [
-      "xjessecodex"
-    ],
-    "rating": 0,
-    "updated": "2026-12-23",
-    "url": "https://github.com/xjessecodex/taskwarrior"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
     "description": "A lightweight Waybar module that integrates Taskwarrior and GNOME Pomodoro, showing your active task, TODO list, and pomodoro timer directly on the bar. Includes double-click pomodoro start, live Taskwarrior syncing, and dark/light themes.",
     "dormant": false,
     "language": [
@@ -15202,6 +15082,26 @@
       "taskserver",
       "taskwarrior2"
     ],
+    "description": "Go library for TaskWarrior 3 built on taskchampion-go (taskrc, urgency, dates, filters, and recurrence).",
+    "dormant": false,
+    "language": [
+      "Go"
+    ],
+    "license": "MIT License",
+    "name": "taskwarrior-go",
+    "owner": [
+      "zakrywilson"
+    ],
+    "rating": 0,
+    "updated": "2026-12-29",
+    "url": "https://github.com/zakrywilson/taskwarrior-go"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
     "description": "Another CLI for TaskWarrior",
     "dormant": true,
     "language": [
@@ -15275,26 +15175,6 @@
     "rating": 1,
     "updated": "2025-06-26",
     "url": "https://github.com/zudochkin/taskwarrior-alfredworkflow"
-  },
-  {
-    "archived": false,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": null,
-    "dormant": false,
-    "language": [
-      "CSS"
-    ],
-    "license": null,
-    "name": "TaskServer",
-    "owner": [
-      "zwullki"
-    ],
-    "rating": 0,
-    "updated": "2026-12-26",
-    "url": "https://github.com/zwullki/TaskServer"
   },
   {
     "archived": false,
