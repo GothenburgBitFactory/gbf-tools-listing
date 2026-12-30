@@ -600,7 +600,7 @@
       "abuhamza"
     ],
     "rating": 6,
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "url": "https://github.com/abuhamza/time-warriors"
   },
   {
@@ -1112,7 +1112,7 @@
     "owner": [
       "codehivetx"
     ],
-    "rating": 3,
+    "rating": 4,
     "updated": "2026-08-15",
     "url": "https://github.com/codehivetx/goosebay"
   },
@@ -1495,25 +1495,6 @@
     "rating": 0,
     "updated": "2022-08-01",
     "url": "https://github.com/fernando-jascovich/xfel-timew-jira"
-  },
-  {
-    "archived": false,
-    "category": [
-      "timewarrior"
-    ],
-    "description": null,
-    "dormant": false,
-    "language": [
-      "N/A"
-    ],
-    "license": null,
-    "name": "taskwarrior-timewarrior-cli-gtd-hooks-81512",
-    "owner": [
-      "fluxnode554"
-    ],
-    "rating": 0,
-    "updated": "2026-11-27",
-    "url": "https://github.com/fluxnode554/taskwarrior-timewarrior-cli-gtd-hooks-81512"
   },
   {
     "archived": false,
@@ -2158,7 +2139,7 @@
       "mconstant"
     ],
     "rating": 0,
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "url": "https://github.com/mconstant/cronicle"
   },
   {
