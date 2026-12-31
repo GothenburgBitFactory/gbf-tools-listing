@@ -556,7 +556,7 @@
     "owner": [
       "CCExtractor"
     ],
-    "rating": 246,
+    "rating": 247,
     "updated": "2026-10-09",
     "url": "https://github.com/CCExtractor/taskwarrior-flutter"
   },
@@ -1177,7 +1177,7 @@
       "GothenburgBitFactory"
     ],
     "rating": 827,
-    "updated": "2026-12-18",
+    "updated": "2026-12-30",
     "url": "https://github.com/GothenburgBitFactory/bugwarrior"
   },
   {
@@ -4182,26 +4182,6 @@
     "url": "https://github.com/brh28/taskwarrior-mcp"
   },
   {
-    "archived": true,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "Docker container for taskwarrior daemon",
-    "dormant": true,
-    "language": [
-      "Shell"
-    ],
-    "license": "GNU General Public License v3.0",
-    "name": "taskd",
-    "owner": [
-      "brianmay"
-    ],
-    "rating": 0,
-    "updated": "2018-05-19",
-    "url": "https://github.com/brianmay/taskd"
-  },
-  {
     "archived": false,
     "category": [
       "taskwarrior2",
@@ -4278,7 +4258,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -8518,7 +8498,7 @@
       "kantord"
     ],
     "rating": 234,
-    "updated": "2026-12-26",
+    "updated": "2026-12-30",
     "url": "https://github.com/kantord/blogtato"
   },
   {
@@ -9338,7 +9318,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -11238,6 +11218,26 @@
     "rating": 5,
     "updated": "2021-10-28",
     "url": "https://github.com/nkakouros-original/ansible-role-taskserver"
+  },
+  {
+    "archived": false,
+    "category": [
+      "taskserver",
+      "taskwarrior2"
+    ],
+    "description": "Installs taskwarrior-web with ansible",
+    "dormant": true,
+    "language": [
+      "N/A"
+    ],
+    "license": null,
+    "name": "ansible-role-taskwarrior-web",
+    "owner": [
+      "nkakouros-original"
+    ],
+    "rating": 0,
+    "updated": "2019-10-08",
+    "url": "https://github.com/nkakouros-original/ansible-role-taskwarrior-web"
   },
   {
     "archived": false,
@@ -13681,7 +13681,7 @@
     "category": [
       "taskwarrior3"
     ],
-    "description": "AI-powered personal task management for Taskwarrior, with daily agendas, reminders, project planning, and an independently installable agent skill and MCP server.",
+    "description": "AI-powered personal task management for Taskwarrior, with daily agendas, reminders, and project planning, provided through a self-hostable MCP server.",
     "dormant": false,
     "language": [
       "Python"
@@ -13692,7 +13692,7 @@
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2026-12-28",
+    "updated": "2026-12-31",
     "url": "https://github.com/taskscout/taskscout"
   },
   {
