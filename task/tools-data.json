@@ -4182,26 +4182,6 @@
     "url": "https://github.com/brh28/taskwarrior-mcp"
   },
   {
-    "archived": true,
-    "category": [
-      "taskserver",
-      "taskwarrior2"
-    ],
-    "description": "Docker container for taskwarrior daemon",
-    "dormant": true,
-    "language": [
-      "Shell"
-    ],
-    "license": "GNU General Public License v3.0",
-    "name": "taskd",
-    "owner": [
-      "brianmay"
-    ],
-    "rating": 0,
-    "updated": "2018-05-19",
-    "url": "https://github.com/brianmay/taskd"
-  },
-  {
     "archived": false,
     "category": [
       "taskwarrior2",
@@ -4278,7 +4258,7 @@
       "brzzdev"
     ],
     "rating": 0,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "url": "https://github.com/brzzdev/SimpleTaskwarrior"
   },
   {
@@ -8577,7 +8557,7 @@
     "owner": [
       "kdheepak"
     ],
-    "rating": 2173,
+    "rating": 2175,
     "updated": "2026-12-29",
     "url": "https://github.com/kdheepak/taskwarrior-tui"
   },
@@ -9338,7 +9318,7 @@
       "linuxcaffe"
     ],
     "rating": 2,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "url": "https://github.com/linuxcaffe/awesome-taskwarrior"
   },
   {
@@ -9837,7 +9817,7 @@
     "owner": [
       "marriagav"
     ],
-    "rating": 82,
+    "rating": 83,
     "updated": "2026-11-17",
     "url": "https://github.com/marriagav/taskchamp"
   },
@@ -10096,7 +10076,7 @@
       "maxjoehnk"
     ],
     "rating": 27,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "url": "https://github.com/maxjoehnk/sidenotes"
   },
   {
@@ -13692,7 +13672,7 @@
       "taskscout"
     ],
     "rating": 1,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "url": "https://github.com/taskscout/taskscout"
   },
   {
@@ -13731,7 +13711,7 @@
     "owner": [
       "taskvanguard"
     ],
-    "rating": 45,
+    "rating": 46,
     "updated": "2026-02-07",
     "url": "https://github.com/taskvanguard/taskvanguard"
   },
